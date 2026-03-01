@@ -1,0 +1,6 @@
+import * as z from "zod"
+
+export const contextSchema = z.object({
+  userId: z.string(),
+  orderId: z.string().optional(),
+})

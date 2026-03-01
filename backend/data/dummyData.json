@@ -1,0 +1,83 @@
+{
+  "orders": [
+    {
+      "orderId": "ORD1001",
+      "userId": "69a36c5a560131bcdcddfddb",
+      "items": [
+        {
+          "productId": "P101",
+          "name": "Wireless Mouse",
+          "price": 799,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 799,
+      "status": "delivered",
+      "createdAt": "2026-02-20T10:30:00Z"
+    },
+    {
+      "orderId": "ORD1002",
+      "userId": "69a36c5a560131bcdcddfddb",
+      "items": [
+        {
+          "productId": "P202",
+          "name": "Keyboard",
+          "price": 1299,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 1299,
+      "status": "shipped",
+      "createdAt": "2026-02-25T14:15:00Z"
+    }
+  ],
+  "payments": [
+    {
+      "paymentId": "PAY5001",
+      "orderId": "ORD1001",
+      "userId": "69a36c5a560131bcdcddfddb",
+      "amount": 799,
+      "method": "UPI",
+      "status": "success",
+      "paidAt": "2026-02-20T10:35:00Z"
+    },
+    {
+      "paymentId": "PAY5002",
+      "orderId": "ORD1002",
+      "userId": "69a36c5a560131bcdcddfddb",
+      "amount": 1299,
+      "method": "Credit Card",
+      "status": "success",
+      "paidAt": "2026-02-25T14:20:00Z"
+    }
+  ],
+  "refunds": [
+    {
+      "refundId": "REF9001",
+      "orderId": "ORD1001",
+      "userId": "69a36c5a560131bcdcddfddb",
+      "amount": 799,
+      "reason": "Product Defective",
+      "status": "processed",
+      "requestedAt": "2026-02-22T09:00:00Z"
+    }
+  ],
+  "deliveries": [
+    {
+      "deliveryId": "DEL7001",
+      "orderId": "ORD1001",
+      "userId": "69a36c5a560131bcdcddfddb",
+      "address": "Ludhiana, Punjab, India",
+      "status": "delivered",
+      "deliveredAt": "2026-02-23T16:00:00Z"
+    },
+    {
+      "deliveryId": "DEL7002",
+      "orderId": "ORD1002",
+      "userId": "69a36c5a560131bcdcddfddb",
+      "address": "Ludhiana, Punjab, India",
+      "status": "in-transit",
+      "expectedDelivery": "2026-03-02T18:00:00Z"
+    }
+  ]
+}

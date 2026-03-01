@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# IDE / Editors
+.idea/
+.vscode/
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# Environment variables (IMPORTANT)
+.env
+.env.*
+!.env.example
+
+# Temp files
+.temp
+.tmp
+
+# Runtime
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Diagnostic reports
+report.*.json
